@@ -1,4 +1,4 @@
-# Terminal Task Manager
+# **TerminusTasks** – Built for those who live in the shell
 
 A fast and efficient persistent task manager for the terminal, built with Python and SQLite. Features colored output, table formatting, and comprehensive task management capabilities.
 
